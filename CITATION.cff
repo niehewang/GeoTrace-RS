@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite GeoTrace-RS and include the commit identifier used in your experiments."
+title: "GeoTrace-RS: Tracing Local Reuse of Segmentation Model Outputs in Composite Remote Sensing Maps"
+type: software
+authors:
+  - family-names: Nie
+    given-names: Hewang
+  - family-names: Yuan
+    given-names: Xuemei
+repository-code: "https://github.com/niehewang/GeoTrace-RS"
+keywords:
+  - remote sensing
+  - map provenance
+  - semantic segmentation
